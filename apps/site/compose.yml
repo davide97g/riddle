@@ -4,6 +4,7 @@ services:
   riddle-site:
     build: .
     restart: unless-stopped
+    mem_limit: 128m
     networks: [dokploy-network]
     healthcheck:
       # 127.0.0.1, not localhost: busybox wget tries ::1 first.
